@@ -17,16 +17,6 @@
 
 ---
 
-## 🚀 How to Use
-
-1. **Run Locally:** Download `SHOP-CALC.html` and double-click to open it in any web browser—no installation, server, or internet connection required.
-2. **Host Free on GitHub Pages:**
-   - Go to your repository **Settings → Pages**.
-   - Under **Build and deployment**, select **Deploy from a branch** (`main` / `root`) and click **Save**.
-   - Rename `SHOP-CALC.html` to `index.html` if you want it to load automatically at your GitHub Pages URL.
-
----
-
 ## 🛠️ Tech Stack
 
 - **HTML5** (Semantic structure & native `<dialog>` modals)
